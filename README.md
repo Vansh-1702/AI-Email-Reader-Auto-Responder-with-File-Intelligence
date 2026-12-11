@@ -1,4 +1,4 @@
-# AI Placement Assistant — upgrade to the existing email project
+# AI Placement Assistant
 
 **Python 3.15 / Windows NumPy block:** read [PYTHON315_FIX.md](PYTHON315_FIX.md). The default retrieval backend now uses Python built-ins and does not import NumPy.
 
