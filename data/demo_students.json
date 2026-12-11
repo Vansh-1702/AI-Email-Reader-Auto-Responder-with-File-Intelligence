@@ -1,0 +1,57 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Aanya Demo",
+    "cgpa": 7.2,
+    "branch": "CSE",
+    "graduation_year": 2027,
+    "active_backlogs": 1,
+    "tenth_percentage": 82,
+    "twelfth_percentage": 78,
+    "gap_months": 0
+  },
+  {
+    "student_id": "S002",
+    "name": "Kabir Demo",
+    "cgpa": 8.4,
+    "branch": "IT",
+    "graduation_year": 2027,
+    "active_backlogs": 0,
+    "tenth_percentage": 88,
+    "twelfth_percentage": 85,
+    "gap_months": 0
+  },
+  {
+    "student_id": "S003",
+    "name": "Meera Demo",
+    "cgpa": 6.4,
+    "branch": "ME",
+    "graduation_year": 2027,
+    "active_backlogs": 2,
+    "tenth_percentage": 72,
+    "twelfth_percentage": 69,
+    "gap_months": 0
+  },
+  {
+    "student_id": "S004",
+    "name": "Rohan Demo",
+    "cgpa": 8.1,
+    "branch": "DS",
+    "graduation_year": 2027,
+    "active_backlogs": null,
+    "tenth_percentage": 80,
+    "twelfth_percentage": 76,
+    "gap_months": 0
+  },
+  {
+    "student_id": "S005",
+    "name": "Isha Demo",
+    "cgpa": 7.8,
+    "branch": "ECE",
+    "graduation_year": 2026,
+    "active_backlogs": 0,
+    "tenth_percentage": 74,
+    "twelfth_percentage": 73,
+    "gap_months": 6
+  }
+]

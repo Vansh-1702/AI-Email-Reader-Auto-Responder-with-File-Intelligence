@@ -1,0 +1,106 @@
+{
+  "name": "UPES public-source collection",
+  "is_demo": false,
+  "institution": "UPES, Dehradun",
+  "checked_on": "2026-11-17",
+  "description": "Attributed summaries checked against official public UPES web pages. Not a copy of the full placement regulations or an institutional endorsement.",
+  "limitations": [
+    "No current company recruitment notices have been added.",
+    "Company CGPA, backlog, batch and deadline rules require an approved notice.",
+    "No personal student records are included.",
+    "Published statistics and alumni achievements are not individual placement guarantees.",
+    "The published campusrecruitment contact is not explicitly labelled as the student placement helpdesk."
+  ],
+  "documents": [
+    {
+      "file": "upes_career_services.md",
+      "title": "UPES career services and placement statistics",
+      "url": "https://www.upes.ac.in/placements",
+      "source_section": "Overview; placement statistics footnote",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "8d409934ed2444630c02c33e2a8b4d64141d332d525f1a1e8bfb80f91dba8e2f",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_summer_internships.md",
+      "title": "UPES summer internships",
+      "url": "https://www.upes.ac.in/placements",
+      "source_section": "Summer Internships",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "58594b7c03111fa219ee0aa563a847bdf16c43b6ad9ba10cf0923a6c0d21a22a",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_edge_preparation.md",
+      "title": "UPES EDGE career preparation and counselling",
+      "url": "https://www.upes.ac.in/capability-enhancement-and-development-schemes",
+      "source_section": "Employability Boot camps; Career Counselling; PEP & PSI",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "9be3834a6219ed3c629941239d4c04b42c1fda1af45c4d0e516ad5ead3fe3bd3",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_student_placement_representatives.md",
+      "title": "UPES student placement representatives",
+      "url": "https://www.upes.ac.in/student-space/student-committees",
+      "source_section": "Student's Placement Representative",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "af83534221a401c3e571b2c2a654c3dbcda816c3d2d0cb1bda577db2d3d7950b",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_alumni_support.md",
+      "title": "UPES NEST alumni career support",
+      "url": "https://www.upes.ac.in/placement/alumni-connect",
+      "source_section": "NEST introduction; Careers; Incubation; Further Education; contact",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "070399b7da08fcebbdb80ecc87e5f87c76ed71d44c88eb33c343695df8710da3",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_recruitment_contact.md",
+      "title": "UPES published recruitment contact and campus scope",
+      "url": "https://www.upes.ac.in/contact",
+      "source_section": "UPES contact entry; Bidholi schools; enrollment queries",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "2df58e6bd4aa4440dffa986486d86286a85c7a4519429d0429acf6601dad300e",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_placement_assistance.md",
+      "title": "UPES public FAQ: assistance and eligibility scope",
+      "url": "https://www.upes.ac.in/admissions/bca",
+      "source_section": "Frequently Asked Questions: placement facility",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "f27fb73b5b24d6e898b3690f3629766414d82140c58fe32ab9bf93ffc3fc3f90",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_computer_science_context.md",
+      "title": "UPES School of Computer Science: learning and outcome context",
+      "url": "https://www.upes.ac.in/school-of-computer-science",
+      "source_section": "Differentiator Model; placement-highlight footnotes",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "19a82326201ad3552f8e4abf35c6ba0358f9320783b321adccc7591d77440a2e",
+      "status": "source_checked_summary"
+    },
+    {
+      "file": "upes_industry_and_global_opportunities.md",
+      "title": "UPES industry links and international opportunities",
+      "url": "https://www.upes.ac.in/faqs",
+      "source_section": "Industry tie-ups; global exposure; international affairs",
+      "checked_on": "2026-11-17",
+      "source_publication_date": null,
+      "sha256": "1ad0a31c15eb93cca0244257ed41eb18ef92ae72aa385a14b8a69dcb47325a1a",
+      "status": "source_checked_summary"
+    }
+  ]
+}

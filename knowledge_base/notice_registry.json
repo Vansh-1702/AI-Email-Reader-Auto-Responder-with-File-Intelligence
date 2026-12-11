@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "synthetic_demo": true,
+  "notices": [
+    {
+      "id": "ATLAS-2027-V1",
+      "drive_id": "atlas-2027",
+      "company": "Atlas Systems",
+      "role": "Graduate Software Engineer",
+      "version": 1,
+      "published_on": "2026-11-01",
+      "effective_from": "2026-11-01",
+      "deadline": "2026-11-18T17:00:00+05:30",
+      "source": "notices/atlas-2027-v1.md",
+      "criteria": {
+        "min_cgpa": 7.5,
+        "max_active_backlogs": 0,
+        "branches": [
+          "CSE",
+          "IT",
+          "DS"
+        ],
+        "graduation_years": [
+          2027
+        ],
+        "min_tenth_percentage": 60,
+        "min_twelfth_percentage": 60,
+        "max_gap_months": 12
+      },
+      "supersedes": null,
+      "status": "open",
+      "source_sha256": "a02d1b7f610c0776f81bd088627909f5dd09f87564c147a8339023089728c30d"
+    },
+    {
+      "id": "ATLAS-2027-V2",
+      "drive_id": "atlas-2027",
+      "company": "Atlas Systems",
+      "role": "Graduate Software Engineer",
+      "version": 2,
+      "published_on": "2026-11-10",
+      "effective_from": "2026-11-10",
+      "deadline": "2026-11-25T17:00:00+05:30",
+      "source": "notices/atlas-2027-v2.md",
+      "criteria": {
+        "min_cgpa": 7.0,
+        "max_active_backlogs": 1,
+        "branches": [
+          "CSE",
+          "IT",
+          "DS"
+        ],
+        "graduation_years": [
+          2027
+        ],
+        "min_tenth_percentage": 60,
+        "min_twelfth_percentage": 60,
+        "max_gap_months": 12
+      },
+      "supersedes": "ATLAS-2027-V1",
+      "status": "open",
+      "source_sha256": "83954292a51c1f08e0ed5d9d8ece5b35f764af2cc907093b4ec6ed435e9c65ce"
+    },
+    {
+      "id": "ATLAS-2027-V3",
+      "drive_id": "atlas-2027",
+      "company": "Atlas Systems",
+      "role": "Graduate Software Engineer",
+      "version": 3,
+      "published_on": "2026-12-01",
+      "effective_from": "2026-12-01",
+      "deadline": "2026-12-15T17:00:00+05:30",
+      "source": "notices/atlas-2027-v3.md",
+      "criteria": {
+        "min_cgpa": 8.0,
+        "max_active_backlogs": 0,
+        "branches": [
+          "CSE",
+          "IT",
+          "DS"
+        ],
+        "graduation_years": [
+          2027
+        ],
+        "min_tenth_percentage": 60,
+        "min_twelfth_percentage": 60,
+        "max_gap_months": 12
+      },
+      "supersedes": "ATLAS-2027-V2",
+      "status": "open",
+      "source_sha256": "8065d8c691c0ea2817fa87a39c2cebdd7c6db871c9a774055e6bacf3ef0b6b1f"
+    },
+    {
+      "id": "NORTHSTAR-2027-V1",
+      "drive_id": "northstar-2027",
+      "company": "Northstar Analytics",
+      "role": "Data Analyst Trainee",
+      "version": 1,
+      "published_on": "2026-11-05",
+      "effective_from": "2026-11-05",
+      "deadline": "2026-11-30T17:00:00+05:30",
+      "source": "notices/northstar-2027-v1.md",
+      "criteria": {
+        "min_cgpa": 7.5,
+        "max_active_backlogs": 0,
+        "branches": [
+          "CSE",
+          "IT",
+          "DS"
+        ],
+        "graduation_years": [
+          2027
+        ],
+        "min_tenth_percentage": 60,
+        "min_twelfth_percentage": 60,
+        "max_gap_months": 12
+      },
+      "supersedes": null,
+      "status": "open",
+      "source_sha256": "bba199bb0190c90ad7d69f94f0048b00659842f570a314f03503c331d2b79f52"
+    },
+    {
+      "id": "CEDAR-2027-V1",
+      "drive_id": "cedar-2027",
+      "company": "Cedar Labs",
+      "role": "Software Trainee",
+      "version": 1,
+      "published_on": "2026-11-07",
+      "effective_from": "2026-11-07",
+      "deadline": "2026-11-28T17:00:00+05:30",
+      "source": "notices/cedar-2027-v1.md",
+      "criteria": {
+        "min_cgpa": 6.5,
+        "max_active_backlogs": 2,
+        "branches": [
+          "CSE",
+          "IT",
+          "DS",
+          "ECE"
+        ],
+        "graduation_years": [
+          2027
+        ],
+        "min_tenth_percentage": 60,
+        "min_twelfth_percentage": 60,
+        "max_gap_months": 24
+      },
+      "supersedes": null,
+      "status": "open",
+      "source_sha256": "ab07bb18ab497043a05e6e3a076e935b00d32fbcc2a170f6133f89bfd0c3f116"
+    }
+  ]
+}

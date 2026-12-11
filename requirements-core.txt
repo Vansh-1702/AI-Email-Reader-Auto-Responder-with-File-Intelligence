@@ -1,0 +1,2 @@
+# Pure-Python dependency; NumPy is optional (requirements-numpy.txt).
+python-dotenv>=1.0,<2

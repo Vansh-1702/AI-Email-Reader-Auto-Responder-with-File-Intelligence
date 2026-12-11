@@ -1,0 +1,13 @@
+groq
+python-dotenv
+google-genai
+pillow
+pywhatkit
+pywin32; sys_platform == "win32"
+
+# RAG
+# Optional numeric acceleration: install requirements-numpy.txt separately.
+pypdf        # optional: only needed to index PDF knowledge-base files
+
+# Tests
+pytest

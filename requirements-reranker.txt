@@ -1,0 +1,2 @@
+-r requirements-placement.txt
+sentence-transformers>=5,<6

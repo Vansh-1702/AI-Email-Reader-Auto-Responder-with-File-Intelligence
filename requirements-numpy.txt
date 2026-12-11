@@ -1,0 +1,3 @@
+# Optional accelerator. The default app does not import NumPy.
+-r requirements-core.txt
+numpy>=1.26,<3

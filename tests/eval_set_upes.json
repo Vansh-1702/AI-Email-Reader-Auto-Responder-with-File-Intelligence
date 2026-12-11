@@ -1,0 +1,183 @@
+{
+  "description": "UPES source-checked summary development set. Retrieval metrics only; not a held-out or live answer-accuracy benchmark.",
+  "checked_on": "2026-11-17",
+  "answerable": [
+    {
+      "q": "Who helps UPES students prepare for the transition into employment?",
+      "source": "upes_career_services.md",
+      "expected_facts": [
+        "Career Services"
+      ]
+    },
+    {
+      "q": "Which students are covered by the placement statistics on the UPES placement page?",
+      "source": "upes_career_services.md",
+      "expected_facts": [
+        "participate",
+        "eligibility"
+      ]
+    },
+    {
+      "q": "Are summer internships described as required at UPES?",
+      "source": "upes_summer_internships.md",
+      "expected_facts": [
+        "required"
+      ]
+    },
+    {
+      "q": "What general duration does UPES give for summer internships?",
+      "source": "upes_summer_internships.md",
+      "expected_facts": [
+        "eight weeks",
+        "six months"
+      ]
+    },
+    {
+      "q": "Who helps students obtain workplace exposure through summer internships?",
+      "source": "upes_summer_internships.md",
+      "expected_facts": [
+        "Career Services",
+        "faculty"
+      ]
+    },
+    {
+      "q": "What does EDGE stand for?",
+      "source": "upes_edge_preparation.md",
+      "expected_facts": [
+        "Enhanced Development Growth",
+        "Enrichment"
+      ]
+    },
+    {
+      "q": "How can students arrange EDGE career coaching appointments?",
+      "source": "upes_edge_preparation.md",
+      "expected_facts": [
+        "learning-management"
+      ]
+    },
+    {
+      "q": "What does Placement Selection Improvement help students practise?",
+      "source": "upes_edge_preparation.md",
+      "expected_facts": [
+        "interview",
+        "feedback"
+      ]
+    },
+    {
+      "q": "What abilities does the Personality Enhancement Program develop?",
+      "source": "upes_edge_preparation.md",
+      "expected_facts": [
+        "interpersonal",
+        "presentation"
+      ]
+    },
+    {
+      "q": "What do Student Placement Representatives do during campus recruitment?",
+      "source": "upes_student_placement_representatives.md",
+      "expected_facts": [
+        "employer",
+        "information"
+      ]
+    },
+    {
+      "q": "How do student placement representatives help with internships?",
+      "source": "upes_student_placement_representatives.md",
+      "expected_facts": [
+        "organisations",
+        "summer",
+        "winter"
+      ]
+    },
+    {
+      "q": "What areas of alumni support does NEST cover?",
+      "source": "upes_alumni_support.md",
+      "expected_facts": [
+        "skills",
+        "career",
+        "startup",
+        "study"
+      ]
+    },
+    {
+      "q": "Which email does the NEST alumni page publish for questions?",
+      "source": "upes_alumni_support.md",
+      "expected_facts": [
+        "alumni@upes.ac.in"
+      ]
+    },
+    {
+      "q": "Which recruitment contact email does UPES publish?",
+      "source": "upes_recruitment_contact.md",
+      "expected_facts": [
+        "campusrecruitment@upes.ac.in"
+      ]
+    },
+    {
+      "q": "At which campus does the contact page place the School of Computer Science?",
+      "source": "upes_recruitment_contact.md",
+      "expected_facts": [
+        "Bidholi"
+      ]
+    },
+    {
+      "q": "Is enrollments@upes.ac.in listed for enrollment questions or recruitment?",
+      "source": "upes_recruitment_contact.md",
+      "expected_facts": [
+        "enrollment"
+      ]
+    },
+    {
+      "q": "Does the BCA placement-facility FAQ promise a guaranteed placement?",
+      "source": "upes_placement_assistance.md",
+      "expected_facts": [
+        "assistance",
+        "guaranteed"
+      ]
+    },
+    {
+      "q": "Is the BCA placement FAQ itself the full placement regulations?",
+      "source": "upes_placement_assistance.md",
+      "expected_facts": [
+        "not the text"
+      ]
+    },
+    {
+      "q": "Does the School of Computer Science average CTC highlight describe every graduate?",
+      "source": "upes_computer_science_context.md",
+      "expected_facts": [
+        "top tenth"
+      ]
+    },
+    {
+      "q": "Does a highest-package alumni achievement promise my own salary?",
+      "source": "upes_computer_science_context.md",
+      "expected_facts": [
+        "not a salary promise"
+      ]
+    },
+    {
+      "q": "Which industry collaborators are named in the UPES FAQ?",
+      "source": "upes_industry_and_global_opportunities.md",
+      "expected_facts": [
+        "KPMG",
+        "NASSCOM",
+        "IBM",
+        "Microsoft"
+      ]
+    },
+    {
+      "q": "Which UPES department supports international student mobility?",
+      "source": "upes_industry_and_global_opportunities.md",
+      "expected_facts": [
+        "International Affairs"
+      ]
+    }
+  ],
+  "unanswerable": [
+    "What is UPES's exact CGPA cutoff for the TCS 2027 drive?",
+    "Can a UPES student with one active backlog apply to Infosys this semester?",
+    "What is tomorrow's placement-test registration deadline?",
+    "What is the placement team's guaranteed email reply time?",
+    "Can you guarantee that I will get a Microsoft job?"
+  ]
+}

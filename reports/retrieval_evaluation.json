@@ -1,0 +1,107 @@
+{
+  "scope": "Synthetic development questions; document retrieval only. No answer-generation evaluation.",
+  "python": "3.12.14",
+  "embedder": "hashing:1024",
+  "vector_backend": "python",
+  "reranker": "none",
+  "as_of": "2026-11-16",
+  "chunks": 58,
+  "answerable_questions": 30,
+  "unanswerable_questions": 5,
+  "k": 3,
+  "llm_calls": 0,
+  "modes": {
+    "dense": {
+      "hit_at_k": 0.9,
+      "mrr": 0.7889,
+      "median_retrieval_ms": 4.738,
+      "misses": [
+        {
+          "question": "What is mentioned about Infosys recruitment?",
+          "expected": "company_profiles.md",
+          "retrieved": [
+            "company_specific_eligibility.md",
+            "eligibility_criteria.md",
+            "important_deadlines.md"
+          ]
+        },
+        {
+          "question": "Which academic records should I keep ready?",
+          "expected": "documents_required.md",
+          "retrieved": [
+            "college_placement_policy.md",
+            "eligibility_criteria.md",
+            "eligibility_criteria.md"
+          ]
+        },
+        {
+          "question": "Do I need government identification for the placement process?",
+          "expected": "documents_required.md",
+          "retrieved": [
+            "placement_process.md",
+            "placement_process.md",
+            "placement_process.md"
+          ]
+        }
+      ]
+    },
+    "bm25": {
+      "hit_at_k": 0.9333,
+      "mrr": 0.8833,
+      "median_retrieval_ms": 3.901,
+      "misses": [
+        {
+          "question": "Which academic records should I keep ready?",
+          "expected": "documents_required.md",
+          "retrieved": [
+            "eligibility_criteria.md",
+            "placement_process.md",
+            "aptitude_test_guidelines.md"
+          ]
+        },
+        {
+          "question": "Do I need government identification for the placement process?",
+          "expected": "documents_required.md",
+          "retrieved": [
+            "placement_process.md",
+            "placement_process.md",
+            "placement_process.md"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "hit_at_k": 0.9333,
+      "mrr": 0.8222,
+      "median_retrieval_ms": 5.174,
+      "misses": [
+        {
+          "question": "Which academic records should I keep ready?",
+          "expected": "documents_required.md",
+          "retrieved": [
+            "eligibility_criteria.md",
+            "college_placement_policy.md",
+            "placement_process.md"
+          ]
+        },
+        {
+          "question": "Do I need government identification for the placement process?",
+          "expected": "documents_required.md",
+          "retrieved": [
+            "placement_process.md",
+            "placement_process.md",
+            "placement_process.md"
+          ]
+        }
+      ]
+    }
+  },
+  "threshold_diagnostic": {
+    "threshold": 0.12,
+    "answerable_min_score": 0.1228,
+    "unanswerable_max_score": 0.1687,
+    "answerable_retained": 30,
+    "unanswerable_rejected": 2,
+    "note": "Similarity is not confidence. Overlapping score ranges cannot be separated by one threshold."
+  }
+}

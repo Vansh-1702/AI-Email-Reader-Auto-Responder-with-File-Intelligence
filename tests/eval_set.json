@@ -1,0 +1,132 @@
+{
+  "answerable": [
+    {
+      "q": "What are the steps in the placement process?",
+      "source": "placement_process.md"
+    },
+    {
+      "q": "How does eligibility verification work?",
+      "source": "placement_process.md"
+    },
+    {
+      "q": "Can students with active backlogs apply?",
+      "source": "eligibility_criteria.md"
+    },
+    {
+      "q": "What affects company eligibility?",
+      "source": "eligibility_criteria.md"
+    },
+    {
+      "q": "What roles may TCS recruit for?",
+      "source": "company_profiles.md"
+    },
+    {
+      "q": "What is mentioned about Infosys recruitment?",
+      "source": "company_profiles.md"
+    },
+    {
+      "q": "Can campus and off-campus eligibility differ?",
+      "source": "company_specific_eligibility.md"
+    },
+    {
+      "q": "What should I do when a company notification is unclear?",
+      "source": "company_specific_eligibility.md"
+    },
+    {
+      "q": "What topics should I prepare for aptitude tests?",
+      "source": "aptitude_test_guidelines.md"
+    },
+    {
+      "q": "What can an online assessment contain?",
+      "source": "aptitude_test_guidelines.md"
+    },
+    {
+      "q": "What technical subjects should I revise?",
+      "source": "interview_guidelines.md"
+    },
+    {
+      "q": "How should I explain my project in an interview?",
+      "source": "interview_guidelines.md"
+    },
+    {
+      "q": "What documents are commonly required?",
+      "source": "documents_required.md"
+    },
+    {
+      "q": "What if I miss a placement test?",
+      "source": "student_faq.md"
+    },
+    {
+      "q": "What are the placement office hours?",
+      "source": "placement_contact.md"
+    },
+    {
+      "q": "Must I register with the placement cell before attending drives?",
+      "source": "college_placement_policy.md"
+    },
+    {
+      "q": "Can I use unfair means during an online assessment?",
+      "source": "college_placement_policy.md"
+    },
+    {
+      "q": "Should I use my official college email address?",
+      "source": "college_placement_policy.md"
+    },
+    {
+      "q": "What happens after a pre-placement talk?",
+      "source": "placement_process.md"
+    },
+    {
+      "q": "Which academic records should I keep ready?",
+      "source": "documents_required.md"
+    },
+    {
+      "q": "Do I need government identification for the placement process?",
+      "source": "documents_required.md"
+    },
+    {
+      "q": "When is the placement office closed?",
+      "source": "placement_contact.md"
+    },
+    {
+      "q": "How long should I allow for a placement office response?",
+      "source": "placement_contact.md"
+    },
+    {
+      "q": "How should I behave in a technical interview?",
+      "source": "interview_guidelines.md"
+    },
+    {
+      "q": "Which deadline applies to resume submission?",
+      "source": "important_deadlines.md"
+    },
+    {
+      "q": "What should I do if a deadline is missing from a notice?",
+      "source": "important_deadlines.md"
+    },
+    {
+      "q": "Which Atlas Systems notice is active and how many active backlogs does it allow?",
+      "source": "notices/atlas-2027-v2.md"
+    },
+    {
+      "q": "What is the minimum CGPA for the Northstar Analytics data analyst drive?",
+      "source": "notices/northstar-2027-v1.md"
+    },
+    {
+      "q": "Which branches are eligible for the Cedar Labs software trainee drive?",
+      "source": "notices/cedar-2027-v1.md"
+    },
+    {
+      "q": "What is the Atlas Systems registration deadline?",
+      "source": "notices/atlas-2027-v2.md"
+    }
+  ],
+  "unanswerable": [
+    "What exact salary will TCS offer this year?",
+    "Who will definitely be selected from my class?",
+    "What is the weather today?",
+    "What is tomorrow's exam timetable?",
+    "Can you guarantee that I will get a job?"
+  ],
+  "description": "Synthetic development evaluation, not a held-out benchmark or placement-company policy source."
+}

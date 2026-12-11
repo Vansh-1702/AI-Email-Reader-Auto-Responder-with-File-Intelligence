@@ -1,0 +1,41 @@
+{
+  "scope": "UPES source-checked summary development set. Retrieval metrics only; not a held-out or live answer-accuracy benchmark.",
+  "python": "3.12.14",
+  "embedder": "hashing:1024",
+  "vector_backend": "python",
+  "reranker": "none",
+  "as_of": "2026-11-16",
+  "chunks": 19,
+  "answerable_questions": 22,
+  "unanswerable_questions": 5,
+  "k": 3,
+  "llm_calls": 0,
+  "modes": {
+    "dense": {
+      "hit_at_k": 1,
+      "mrr": 0.947,
+      "median_retrieval_ms": 1.23,
+      "misses": []
+    },
+    "bm25": {
+      "hit_at_k": 1,
+      "mrr": 1.0,
+      "median_retrieval_ms": 1.014,
+      "misses": []
+    },
+    "hybrid": {
+      "hit_at_k": 1,
+      "mrr": 1.0,
+      "median_retrieval_ms": 1.047,
+      "misses": []
+    }
+  },
+  "threshold_diagnostic": {
+    "threshold": 0.12,
+    "answerable_min_score": 0.152,
+    "unanswerable_max_score": 0.2329,
+    "answerable_retained": 22,
+    "unanswerable_rejected": 1,
+    "note": "Similarity is not confidence. Overlapping score ranges cannot be separated by one threshold."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "scope": "Synthetic deterministic rule and offline-workflow checks; not LLM-agent accuracy.",
+  "as_of": "2026-11-16",
+  "rule_cases": 15,
+  "rule_cases_passed": 15,
+  "median_workflow_ms": 0.62,
+  "version_cases": [
+    {
+      "date": "2026-11-05",
+      "expected": "ATLAS-2027-V1",
+      "actual": "ATLAS-2027-V1",
+      "passed": true
+    },
+    {
+      "date": "2026-11-16",
+      "expected": "ATLAS-2027-V2",
+      "actual": "ATLAS-2027-V2",
+      "passed": true
+    },
+    {
+      "date": "2026-12-02",
+      "expected": "ATLAS-2027-V3",
+      "actual": "ATLAS-2027-V3",
+      "passed": true
+    }
+  ],
+  "rule_results": [
+    {
+      "student": "S001",
+      "company": "Atlas Systems",
+      "expected": "eligible",
+      "actual": "eligible",
+      "passed": true,
+      "latency_ms": 1.78
+    },
+    {
+      "student": "S001",
+      "company": "Northstar Analytics",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.79
+    },
+    {
+      "student": "S001",
+      "company": "Cedar Labs",
+      "expected": "eligible",
+      "actual": "eligible",
+      "passed": true,
+      "latency_ms": 0.62
+    },
+    {
+      "student": "S002",
+      "company": "Atlas Systems",
+      "expected": "eligible",
+      "actual": "eligible",
+      "passed": true,
+      "latency_ms": 0.73
+    },
+    {
+      "student": "S002",
+      "company": "Northstar Analytics",
+      "expected": "eligible",
+      "actual": "eligible",
+      "passed": true,
+      "latency_ms": 0.92
+    },
+    {
+      "student": "S002",
+      "company": "Cedar Labs",
+      "expected": "eligible",
+      "actual": "eligible",
+      "passed": true,
+      "latency_ms": 0.63
+    },
+    {
+      "student": "S003",
+      "company": "Atlas Systems",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.58
+    },
+    {
+      "student": "S003",
+      "company": "Northstar Analytics",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.59
+    },
+    {
+      "student": "S003",
+      "company": "Cedar Labs",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.57
+    },
+    {
+      "student": "S004",
+      "company": "Atlas Systems",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "passed": true,
+      "latency_ms": 0.8
+    },
+    {
+      "student": "S004",
+      "company": "Northstar Analytics",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "passed": true,
+      "latency_ms": 0.64
+    },
+    {
+      "student": "S004",
+      "company": "Cedar Labs",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "passed": true,
+      "latency_ms": 0.57
+    },
+    {
+      "student": "S005",
+      "company": "Atlas Systems",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.61
+    },
+    {
+      "student": "S005",
+      "company": "Northstar Analytics",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.59
+    },
+    {
+      "student": "S005",
+      "company": "Cedar Labs",
+      "expected": "ineligible",
+      "actual": "ineligible",
+      "passed": true,
+      "latency_ms": 0.56
+    }
+  ],
+  "llm_calls": 0
+}
